@@ -862,7 +862,8 @@ def onglet_radar(s, final, noms, exclus):
     with graphe:
         st.plotly_chart(figure)
     with details, st.container(border=True):
-        st.markdown(f"**{noms[cible]}** · {statut(cible, exclus, s["consensus"])}")
+        etat = statut(cible, exclus, s["consensus"])
+        st.markdown(f"**{noms[cible]}** · {etat}")
         manques = [(a, v) for a, v in axes if v is not None and v < 100]
         forts = [a for a, v in axes if v is not None and v >= 100]
         inconnus = [a for a, v in axes if v is None]
