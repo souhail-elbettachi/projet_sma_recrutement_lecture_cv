@@ -1,6 +1,6 @@
 """Huit CV fictifs de contrôle, aux styles variés, écrits après le lecteur et sans le régler dessus.
 
-Le premier résultat obtenu est noté dans le README : c'est l'estimation la plus honnête de la lecture
+Le premier résultat obtenu est noté dans docs/fonctionnement.md : c'est l'estimation la plus honnête de la lecture
 par règles. Mêmes champs que cv_fictifs.py (voir mesurer_cv.py --controle).
 """
 
