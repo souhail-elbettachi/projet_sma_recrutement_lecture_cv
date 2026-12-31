@@ -240,3 +240,5 @@ Ces candidats sont fictifs : les chiffres décrivent le système, pas de vrais r
 
 Souhail El Bettachi et Youssef Benayad, Master Big Data & Intelligence Artificielle,
 Université Ibn Tofail. Encadrement : Mme Najat Rafalia.
+#   p r o j e t _ s m a _ r e c r u t e m e n t _ l e c t u r e _ c v  
+ 
